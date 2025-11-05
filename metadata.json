@@ -1,0 +1,5 @@
+{
+  "name": "Van Hien University AI Assistant",
+  "description": "A prototype web page for an educational portal extension at Van Hien University, integrating an AI Assistant section into the 'Personal Information' area.",
+  "requestFramePermissions": []
+}
